@@ -1,0 +1,93 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal {
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  padding: 40px;
+  width: 450px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.iconContainer {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.plusIcon {
+  font-size: 40px;
+  font-weight: 300;
+  color: #000000;
+  line-height: 1;
+}
+
+.title {
+  font-size: 19px;
+  font-weight: 600;
+  color: #000000;
+  margin: 0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.input {
+  padding: 15px 20px;
+  border: 1px solid #E5E5E5;
+  border-radius: 20px;
+  font-size: 14px;
+  outline: none;
+  background-color: #F5F5F5;
+  color: #000000;
+}
+
+.input::placeholder {
+  color: #C4C4C4;
+}
+
+.input:focus {
+  border-color: #0085FF;
+  background-color: #FFFFFF;
+}
+
+.removeButton {
+  padding: 5px 10px;
+  background-color: #0085FF;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 20px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: block;
+  margin: 0 auto; /* Центрирует кнопку */
+}
+
+.removeButton:hover {
+  background-color: #DD0000;
+}

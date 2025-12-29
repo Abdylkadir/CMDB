@@ -1,0 +1,60 @@
+.header {
+height: 120px;
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  padding: 0 40px 0 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+.headerContent {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.placeholder {
+  flex: 1;
+}
+
+.profileButton {
+  
+  object-fit: contain;
+  border: none;
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.profileButton:hover {
+  background-color: #F5F5F5;
+  transform: scale(1.05);
+}
+
+.profileIcon {
+  width: 66px;
+  height: 66px;
+}
+
+.logo {
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.logo:hover {
+  opacity: 0.8;
+}
+
+.logoImage {
+  display: block;
+  height: 100%; /* или фиксированную высоту */
+  width: auto;
+}

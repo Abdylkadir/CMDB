@@ -1,0 +1,247 @@
+.ciPage {
+  display: flex;
+  gap: 30px;
+  height: calc(100vh - 120px);
+}
+
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 20px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 600;
+  margin: 0;
+  color: #000000;
+  align-self: flex-start;
+}
+
+.searchContainer {
+  position: relative;
+  width: 660px;
+}
+
+.searchInput {
+  width: 100%;
+  height: 44px;
+  padding: 0 40px 0 20px;
+  border: 1px solid rgba(120, 120, 128, 0.16);
+  border-radius: 22px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+  background-color: rgba(120, 120, 128, 0.16);
+}
+
+.searchInput:focus {
+  border-color: #0085FF;
+}
+
+.searchIcon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.searchIcon img {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.subtitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  color: #000000;
+}
+
+.filtersRow {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 15px;
+}
+
+.filterInput {
+  padding: 10px 15px;
+  border: 1px solid #E5E5E5;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  width: 120px;
+  text-align: center; 
+}
+
+.filterInput:focus {
+  border-color: #0085FF;
+}
+
+
+.clearButton {
+  padding: 10px 20px;
+  background-color: transparent;
+  border: 1px solid #E5E5E5;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  margin-left: 200px; /* Фиксированный отступ для центрирования */
+}
+
+.clearButton:hover {
+  background-color: #F5F5F5;
+  border-color: #D0D0D0;
+}
+
+.actionButton {
+  padding: 10px 20px;
+  background-color: #0085FF;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.actionButton:first-of-type {
+  margin-left: auto; /* Отодвигает синие кнопки к правому краю */
+}
+
+.actionButton:hover {
+  background-color: #0070DD;
+}
+
+.contentWrapper {
+  display: flex;
+  gap: 20px;
+  flex: 1;
+  overflow: hidden;
+}
+
+.tableContainer {
+  flex: 1;
+  overflow-y: auto;
+  border: 1px solid #E5E5E5;
+  border-radius: 8px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table thead {
+  background-color: #F9F9F9;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  color: #000000;
+  border-bottom: 2px solid #E5E5E5;
+}
+
+.table tbody tr {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #F5F5F5;
+}
+
+.table tbody tr.selectedRow {
+  background-color: #E3F2FD;
+}
+
+.table td {
+  padding: 15px;
+  font-size: 14px;
+  color: #333333;
+  border-bottom: 1px solid #F0F0F0;
+}
+
+.detailPanel {
+  width: 252px;
+  height: 316px;
+  background-color: #D9D9D9;
+  border-radius: 20px;
+  padding: 25px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.detailTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  color: #000000;
+  text-align: center;
+}
+
+.detailGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.detailItem {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.detailLabel {
+  font-size: 12px;
+  color: #000000;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.detailValue {
+  font-size: 14px;
+  color: #000000;
+  font-weight: 400;
+  text-align: right;
+}
+
+.detailDivider {
+  width: 100%;
+  height: 1px;
+  background-color: #000000;
+  margin: 3px 0;
+
+}
+
+
+.rightButtons {
+  margin-left: auto;
+  display: flex;
+  gap: 15px;
+}

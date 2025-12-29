@@ -1,0 +1,48 @@
+.inputWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #000000;
+  margin-bottom: 2px;
+}
+
+.input {
+  padding: 16px 20px;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  font-family: inherit;
+  background-color: #FFFFFF;
+  color: #000000;
+  transition: all 0.2s ease;
+  outline: none;
+  box-shadow: 0 0 0 1px #E0E0E0 inset;
+}
+
+.input:focus {
+  box-shadow: 0 0 0 2px #0085FF inset;
+}
+
+.input::placeholder {
+  color: #C4C4C4;
+}
+
+.input.error {
+  box-shadow: 0 0 0 2px #dc2626 inset;
+}
+
+.errorText {
+  font-size: 13px;
+  color: #dc2626;
+  margin-top: 4px;
+}
+
+.fullWidth {
+  width: 100%;
+}
